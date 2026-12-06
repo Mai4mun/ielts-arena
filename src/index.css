@@ -1,0 +1,324 @@
+@font-face {
+  font-family: "Nunito Sans";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("/fonts/nunito-sans-latin.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Baloo 2";
+  font-style: normal;
+  font-weight: 500 800;
+  font-display: swap;
+  src: url("/fonts/baloo-2-latin.woff2") format("woff2");
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   DESIGN TOKENS
+   ============================================================ */
+:root {
+  /* Light theme */
+  --bg: #f6f7fb;
+  --bg-secondary: #eef0f7;
+  --surface: #ffffff;
+  --surface-2: #fbfcff;
+  --text: #1f2733;
+  --text-secondary: #5a6473;
+  --border: #e4e7f0;
+  --ring: #c9d2e6;
+  --shadow: rgba(31, 39, 51, 0.16);
+
+  --accent-blue: #4f8cff;
+  --accent-green: #34c77b;
+  --accent-orange: #ff9a3d;
+  --accent-purple: #9b6cff;
+  --brand-pink: #ff6fae;
+  --brand-yellow: #ffce4f;
+  --brand-teal: #2dd4bf;
+
+  /* font scale (applied to :root) */
+  --font-scale: 1;
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  /* Rich dark theme — carefully graded, not a pure inversion */
+  --bg: #12161f;
+  --bg-secondary: #0e1118;
+  --surface: #1b212e;
+  --surface-2: #232b3a;
+  --text: #eef2f9;
+  --text-secondary: #a3aeba;
+  --border: #2b3342;
+  --ring: #3a4456;
+  --shadow: rgba(0, 0, 0, 0.55);
+
+  --accent-blue: #6ea2ff;
+  --accent-green: #4fd797;
+  --accent-orange: #ffab5c;
+  --accent-purple: #b18cff;
+  --brand-pink: #ff8cc1;
+  --brand-yellow: #ffd76b;
+  --brand-teal: #4fdccb;
+
+  color-scheme: dark;
+}
+
+/* ============================================================
+   BASE
+   ============================================================ */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  font-size: calc(16px * var(--font-scale));
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Nunito Sans", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+  transition:
+    background-color 0.35s ease,
+    color 0.35s ease;
+}
+
+/* Scaled typography helper — pages read this for readable content */
+.readable {
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  font-family: "Baloo 2", ui-sans-serif, system-ui, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Theme transition — lightweight, only on color/background */
+.theme-anim,
+.theme-anim * {
+  transition:
+    background-color 0.35s ease,
+    border-color 0.35s ease,
+    color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+/* ============================================================
+   SCROLLBARS
+   ============================================================ */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--ring) transparent;
+}
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+*::-webkit-scrollbar-thumb {
+  background: var(--ring);
+  border-radius: 999px;
+  border: 2px solid transparent;
+  background-clip: content-box;
+}
+*::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+  background-clip: content-box;
+}
+
+/* ============================================================
+   FOCUS VISIBILITY
+   ============================================================ */
+:focus-visible {
+  outline: 3px solid var(--accent-blue);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* ============================================================
+   ANIMATIONS
+   ============================================================ */
+@keyframes floatY {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+@keyframes popIn {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+@keyframes slideUpIn {
+  0% {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes titleGradient {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+@keyframes spinSlow {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@keyframes bounceSoft {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-pop {
+  animation: popIn 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+.animate-up {
+  animation: slideUpIn 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.animate-fade {
+  animation: fadeIn 0.5s ease both;
+}
+.animate-float {
+  animation: floatY 6s ease-in-out infinite;
+}
+.animate-bounce-soft {
+  animation: bounceSoft 1.6s ease-in-out infinite;
+}
+
+/* Gradient animated hero title */
+.hero-title {
+  background: linear-gradient(
+    90deg,
+    var(--accent-blue),
+    var(--accent-purple),
+    var(--accent-orange),
+    var(--accent-green),
+    var(--accent-blue)
+  );
+  background-size: 300% 300%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: titleGradient 8s ease infinite;
+}
+
+/* Cartoon pill / button */
+.pill {
+  border-radius: 999px;
+}
+
+/* Card hover lift */
+.card-lift {
+  transition:
+    transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1),
+    box-shadow 0.25s ease;
+  will-change: transform;
+}
+.card-lift:hover {
+  transform: translateY(-6px);
+}
+.card-lift:active {
+  transform: translateY(-2px) scale(0.985);
+}
+
+/* Drawer slide */
+.drawer-panel {
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.drawer-backdrop {
+  transition: opacity 0.3s ease;
+}
+
+/* Search expand */
+.search-expand {
+  transition:
+    width 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.3s ease;
+  overflow: hidden;
+}
+
+/* Toast */
+.toast-in {
+  animation: slideUpIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Prevent text selection while dragging board */
+.no-select {
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .hero-title {
+    animation: none;
+  }
+}
+
+/* Utility: touch target min size for critical controls */
+.touch-target {
+  min-width: 48px;
+  min-height: 48px;
+}
+
+/* Print */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
