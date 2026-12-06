@@ -1,0 +1,116 @@
+
+> from-batch-107@1.0.0 test
+> node tests/workflows.mjs && node tests/touch-and-files.mjs && node tests/edge-cases.mjs
+
+PASS Homepage and ten destinations
+PASS Drawer, nested Notes and persisted dark theme
+PASS Keyboard search and page navigation
+PASS Font scaling persists
+PASS Create and draw a persistent board in split-screen
+PASS Undo and redo real objects
+PASS Split persists across navigation without canvas remount
+PASS All split presets and draggable divider
+PASS Shapes, text, image and brush options
+PASS Layer add, lock, hide and protection
+PASS Slides add, duplicate, reorder, delete and backgrounds
+PASS Save and refresh preserve board
+PASS JSON, PNG, PDF exports and import
+PASS Board focus floating exit preserves canvas
+PASS Teacher notes and bookmarks
+PASS Countdown, pause, resume, reset and stopwatch
+PASS All routes exist with intentional empty content
+[
+  {
+    "name": "Homepage and ten destinations",
+    "status": "PASS"
+  },
+  {
+    "name": "Drawer, nested Notes and persisted dark theme",
+    "status": "PASS"
+  },
+  {
+    "name": "Keyboard search and page navigation",
+    "status": "PASS"
+  },
+  {
+    "name": "Font scaling persists",
+    "status": "PASS"
+  },
+  {
+    "name": "Create and draw a persistent board in split-screen",
+    "status": "PASS"
+  },
+  {
+    "name": "Undo and redo real objects",
+    "status": "PASS"
+  },
+  {
+    "name": "Split persists across navigation without canvas remount",
+    "status": "PASS"
+  },
+  {
+    "name": "All split presets and draggable divider",
+    "status": "PASS"
+  },
+  {
+    "name": "Shapes, text, image and brush options",
+    "status": "PASS"
+  },
+  {
+    "name": "Layer add, lock, hide and protection",
+    "status": "PASS"
+  },
+  {
+    "name": "Slides add, duplicate, reorder, delete and backgrounds",
+    "status": "PASS"
+  },
+  {
+    "name": "Save and refresh preserve board",
+    "status": "PASS"
+  },
+  {
+    "name": "JSON, PNG, PDF exports and import",
+    "status": "PASS"
+  },
+  {
+    "name": "Board focus floating exit preserves canvas",
+    "status": "PASS"
+  },
+  {
+    "name": "Teacher notes and bookmarks",
+    "status": "PASS"
+  },
+  {
+    "name": "Countdown, pause, resume, reset and stopwatch",
+    "status": "PASS"
+  },
+  {
+    "name": "All routes exist with intentional empty content",
+    "status": "PASS"
+  },
+  {
+    "name": "No uncaught browser errors",
+    "status": "PASS"
+  }
+]
+PASS One-finger touch handwriting
+PASS Two-finger pinch zoom does not add a stroke or change slides
+PASS Select and move a freehand object
+PASS Duplicate and delete selected objects
+PASS Object eraser removes an editable stroke
+PASS Touch slide chevrons work independently of pinch
+PASS Global fullscreen/focus enter and floating exit
+PASS Presentation mode enters/exits without losing slides
+PASS Board file rename, duplicate and confirmed deletion
+PASS Ten templates and new board from template
+PASS Split collapse and reopen preserve board
+PASS No document overflow at 1080p, 1440p, 4K, laptop, tablet and mobile
+consoleErrors []
+PASS Denied fullscreen retains usable distraction-free fallback
+PASS Home page can be bookmarked through the collection utility
+PASS Touch-sized classroom font controls remain accessible on small screens
+PASS Damaged backup is rejected without replacing or crashing the board
+PASS All geometric tools, pencil and transparent highlighter create real objects
+PASS Text can be inserted and reopened for editing
+PASS Closing and reopening the timer preserves its running state
+PASS Reduced-motion CSS is honored

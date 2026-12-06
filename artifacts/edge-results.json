@@ -1,0 +1,37 @@
+{
+  "results": [
+    {
+      "name": "Denied fullscreen retains usable distraction-free fallback",
+      "status": "PASS"
+    },
+    {
+      "name": "Home page can be bookmarked through the collection utility",
+      "status": "PASS"
+    },
+    {
+      "name": "Touch-sized classroom font controls remain accessible on small screens",
+      "status": "PASS"
+    },
+    {
+      "name": "Damaged backup is rejected without replacing or crashing the board",
+      "status": "PASS"
+    },
+    {
+      "name": "All geometric tools, pencil and transparent highlighter create real objects",
+      "status": "PASS"
+    },
+    {
+      "name": "Text can be inserted and reopened for editing",
+      "status": "PASS"
+    },
+    {
+      "name": "Closing and reopening the timer preserves its running state",
+      "status": "PASS"
+    },
+    {
+      "name": "Reduced-motion CSS is honored",
+      "status": "PASS"
+    }
+  ],
+  "errors": []
+}
