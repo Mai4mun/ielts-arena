@@ -1,0 +1,15 @@
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
+
+export default defineConfig({
+  plugins: [react()],
+  server: {
+    host: true,
+    allowedHosts: [".e2b.app"],
+    port: 5173,
+  },
+  build: {
+    target: "es2019",
+    chunkSizeWarningLimit: 1500,
+  },
+});
