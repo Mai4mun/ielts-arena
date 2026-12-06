@@ -1,0 +1,54 @@
+{
+  "results": [
+    {
+      "name": "One-finger touch handwriting",
+      "status": "PASS"
+    },
+    {
+      "name": "Two-finger pinch zoom does not add a stroke or change slides",
+      "status": "PASS"
+    },
+    {
+      "name": "Select and move a freehand object",
+      "status": "PASS"
+    },
+    {
+      "name": "Duplicate and delete selected objects",
+      "status": "PASS"
+    },
+    {
+      "name": "Object eraser removes an editable stroke",
+      "status": "PASS"
+    },
+    {
+      "name": "Touch slide chevrons work independently of pinch",
+      "status": "PASS"
+    },
+    {
+      "name": "Global fullscreen/focus enter and floating exit",
+      "status": "PASS"
+    },
+    {
+      "name": "Presentation mode enters/exits without losing slides",
+      "status": "PASS"
+    },
+    {
+      "name": "Board file rename, duplicate and confirmed deletion",
+      "status": "PASS"
+    },
+    {
+      "name": "Ten templates and new board from template",
+      "status": "PASS"
+    },
+    {
+      "name": "Split collapse and reopen preserve board",
+      "status": "PASS"
+    },
+    {
+      "name": "No document overflow at 1080p, 1440p, 4K, laptop, tablet and mobile",
+      "status": "PASS"
+    }
+  ],
+  "errors": [],
+  "warnings": []
+}

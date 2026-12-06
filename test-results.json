@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Homepage and ten destinations",
+    "status": "PASS"
+  },
+  {
+    "name": "Drawer, nested Notes and persisted dark theme",
+    "status": "PASS"
+  },
+  {
+    "name": "Keyboard search and page navigation",
+    "status": "PASS"
+  },
+  {
+    "name": "Font scaling persists",
+    "status": "PASS"
+  },
+  {
+    "name": "Create and draw a persistent board in split-screen",
+    "status": "PASS"
+  },
+  {
+    "name": "Undo and redo real objects",
+    "status": "PASS"
+  },
+  {
+    "name": "Split persists across navigation without canvas remount",
+    "status": "PASS"
+  },
+  {
+    "name": "All split presets and draggable divider",
+    "status": "PASS"
+  },
+  {
+    "name": "Shapes, text, image and brush options",
+    "status": "PASS"
+  },
+  {
+    "name": "Layer add, lock, hide and protection",
+    "status": "PASS"
+  },
+  {
+    "name": "Slides add, duplicate, reorder, delete and backgrounds",
+    "status": "PASS"
+  },
+  {
+    "name": "Save and refresh preserve board",
+    "status": "PASS"
+  },
+  {
+    "name": "JSON, PNG, PDF exports and import",
+    "status": "PASS"
+  },
+  {
+    "name": "Board focus floating exit preserves canvas",
+    "status": "PASS"
+  },
+  {
+    "name": "Teacher notes and bookmarks",
+    "status": "PASS"
+  },
+  {
+    "name": "Countdown, pause, resume, reset and stopwatch",
+    "status": "PASS"
+  },
+  {
+    "name": "All routes exist with intentional empty content",
+    "status": "PASS"
+  },
+  {
+    "name": "No uncaught browser errors",
+    "status": "PASS"
+  }
+]
